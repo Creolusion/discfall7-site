@@ -1,0 +1,11 @@
+# Discfall 7 public site (GitHub Pages / Jekyll).
+# The support e-mail is defined ONLY here; every page uses {{ site.support_email }}.
+title: Discfall 7
+developer: Creolusion
+support_email: SUPPORT_EMAIL_TBD
+play_url: https://play.google.com/store/apps/details?id=com.creolusion.discfall7
+policy_effective_date: December 16, 2026
+baseurl: /discfall7-site
+url: https://ratelmind.github.io
+markdown: kramdown
+exclude: []

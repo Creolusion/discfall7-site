@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} - {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: 'Discfall 7, a number-disc puzzle game by Creolusion.' }}">
+  <link rel="icon" href="{{ '/assets/icon-192.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/icon-192.png' | relative_url }}" alt="" width="40" height="40"><span>Discfall <b>7</b></span></a>
+    <nav>
+      <a href="{{ '/privacy.html' | relative_url }}">Privacy</a>
+      <a href="{{ '/terms.html' | relative_url }}">Terms</a>
+      <a href="{{ '/support.html' | relative_url }}">Support</a>
+    </nav>
+  </header>
+  <main>
+{{ content }}
+  </main>
+  <footer>&copy; 2026 {{ site.developer }}. Discfall 7 is developed and published by {{ site.developer }}.</footer>
+</body>
+</html>
