@@ -16,4 +16,4 @@ description: Discfall 7 is a number-disc puzzle game for Android by Creolusion. 
 - [Terms of Use]({{ '/terms.html' | relative_url }})
 - [Support and contact]({{ '/support.html' | relative_url }})
 
-Developer: {{ site.developer }}. Contact: {{ site.support_email }}
+Developer: {{ site.developer }} ({{ site.legal_name }}, {{ site.legal_country }}). Contact: [{{ site.support_email }}](mailto:{{ site.support_email }})

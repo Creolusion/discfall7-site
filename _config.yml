@@ -2,6 +2,12 @@
 # The support e-mail is defined ONLY here; every page uses {{ site.support_email }}.
 title: Discfall 7
 developer: Creolusion
+# Legal entity (publisher, data controller). Shown in privacy, terms, support and footer.
+legal_name: Creolusion OÜ
+legal_country: Estonia
+# OPTIONAL placeholders: leave empty to hide; fill in to show them in the privacy policy and terms.
+legal_registry_code: ""
+legal_address: ""
 support_email: contact@creolusion.com
 play_url: https://play.google.com/store/apps/details?id=com.creolusion.discfall7
 policy_effective_date: December 16, 2026

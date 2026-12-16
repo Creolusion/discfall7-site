@@ -7,7 +7,7 @@ description: Terms for using the Discfall 7 app.
 
 **Effective date:** {{ site.policy_effective_date }}
 
-These terms apply to the Android game **Discfall 7** (the "App") published by **{{ site.developer }}** ("we", "us"). By installing or using the App you agree to them. If you do not agree, do not use the App.
+These terms apply to the Android game **Discfall 7** (the "App") published by **{{ site.legal_name }}**, a company registered in {{ site.legal_country }}{% if site.legal_registry_code != "" %} (registry code {{ site.legal_registry_code }}){% endif %}{% if site.legal_address != "" %}, {{ site.legal_address }}{% endif %}, under the name {{ site.developer }} ("we", "us"). By installing or using the App you agree to them. If you do not agree, do not use the App.
 
 ## 1. Who may use the App
 
@@ -35,7 +35,7 @@ Do not cheat, exploit bugs, or interfere with leaderboards or with other players
 
 ## 7. Intellectual property
 
-The App, including its design, graphics, sounds, music, text and code, belongs to {{ site.developer }} or its licensors (fonts are used under the SIL Open Font License). These terms do not transfer any ownership to you.
+The App, including its design, graphics, sounds, music, text and code, belongs to {{ site.legal_name }} or its licensors (fonts are used under the SIL Open Font License). These terms do not transfer any ownership to you.
 
 ## 8. Availability and changes
 
@@ -47,16 +47,20 @@ The App is provided "as is" and "as available", without warranties of any kind, 
 
 ## 10. Limitation of liability
 
-To the extent permitted by law, {{ site.developer }} is not liable for indirect, incidental or consequential damages, or for loss of data or game progress, arising from your use of the App. Our total liability is limited to the amount you paid for the App in the twelve months before the claim.
+To the extent permitted by law, {{ site.legal_name }} is not liable for indirect, incidental or consequential damages, or for loss of data or game progress, arising from your use of the App. Our total liability is limited to the amount you paid for the App in the twelve months before the claim.
 
-## 11. Privacy
+## 11. Governing law
+
+These terms are governed by the laws of {{ site.legal_country }}. If you are a consumer, you keep the protection of the mandatory laws of the country where you live, and you may bring claims in the courts of that country.
+
+## 12. Privacy
 
 Our [Privacy Policy]({{ '/privacy.html' | relative_url }}) explains how data is handled.
 
-## 12. Changes to these terms
+## 13. Changes to these terms
 
 We may update these terms. We will post the new version on this page and update the effective date; when the change is significant, the App will ask you to review it. Continuing to use the App after a change means you accept the updated terms.
 
-## 13. Contact
+## 14. Contact
 
-{{ site.developer }}, e-mail: **{{ site.support_email }}**
+{{ site.legal_name }} ({{ site.legal_country }}), e-mail: **[{{ site.support_email }}](mailto:{{ site.support_email }})**

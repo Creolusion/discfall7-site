@@ -7,7 +7,11 @@ description: How the Discfall 7 app handles data.
 
 **Effective date:** {{ site.policy_effective_date }}
 
-This policy explains what data the Android game **Discfall 7** (the "App") uses, why, and the choices you have. The App is developed and published by **{{ site.developer }}** ("we", "us"). Contact: **{{ site.support_email }}**.
+This policy explains what data the Android game **Discfall 7** (the "App") uses, why, and the choices you have. The App is developed and published by **{{ site.legal_name }}** ({{ site.legal_country }}) under the name {{ site.developer }} ("we", "us").
+
+## Data controller
+
+The controller of personal data processed for the App is **{{ site.legal_name }}**, a company registered in {{ site.legal_country }}{% if site.legal_registry_code != "" %} (registry code {{ site.legal_registry_code }}){% endif %}{% if site.legal_address != "" %}, {{ site.legal_address }}{% endif %}. Contact for all privacy matters: **[{{ site.support_email }}](mailto:{{ site.support_email }})**.
 
 We do not run our own servers for the App. We do not ask for your name, e-mail address, phone number, location, contacts, photos or files. The App does not require an account. The services listed below are provided by Google and process some data when the App uses them.
 
@@ -43,42 +47,55 @@ If you are signed in to **Google Play Games**, the App uses it for achievements,
 
 The "Remove Ads" purchase is processed by **Google Play**. We never see your payment details. The App receives purchase information from Google Play (product, purchase token, order status) and checks it on your device to unlock the purchase. Refunds follow Google Play's policies.
 
-## 6. In-app reviews and updates
+## 6. In-app reviews, updates and support e-mails
 
 When the App asks for a rating, it uses the Google Play In-App Review API; your review goes directly to Google Play. When an update is required, the App may use the Google Play In-App Updates API.
 
-## 7. Sharing
+If you e-mail us, we receive your e-mail address and whatever you include in the message (for example your Player ID). We use it only to answer you.
+
+## 7. Legal bases (GDPR)
+
+Where the EU or UK GDPR applies, we rely on these legal bases:
+
+- **Consent** (Art. 6(1)(a)): personalised ads and storing or reading advertising information on your device; analytics where consent is required. You can withdraw consent at any time in **Settings &gt; Privacy options**; this does not affect processing done before.
+- **Contract** (Art. 6(1)(b)): providing the App and the features you choose to use, such as saving progress, Play Games and delivering your purchase.
+- **Legitimate interests** (Art. 6(1)(f)): crash reports and remote configuration to keep the App stable and secure, non-personalised or limited ads to fund the free version where the law allows them without consent, and answering support e-mails. You can object to this processing by contacting us.
+
+## 8. Sharing
 
 We do not sell your personal data. Data is shared only with the Google services described above, which act under their own terms or as our service providers. Sharing your score uses Android's share sheet; you choose the app and the content is sent only when you confirm.
 
-## 8. Security and international transfers
+## 9. Security and international transfers
 
-Data sent by the App to Google services is encrypted in transit (HTTPS/TLS). Google may process data in the United States and other countries, under its own safeguards.
+Data sent by the App to Google services is encrypted in transit (HTTPS/TLS). Google may process data in the United States and other countries outside the European Economic Area. Such transfers rely on the EU-U.S. Data Privacy Framework, under which Google LLC is certified, and on the European Commission's Standard Contractual Clauses.
 
-## 9. Retention and deletion
+## 10. Retention and deletion
 
 - Local data: until you clear the App's data or uninstall it.
 - Analytics: kept according to the Google Analytics retention setting for event data, then deleted.
 - Crash reports: 90 days.
+- Support e-mails: as long as needed to handle your request.
 - Play Games data: until you delete it in Play Games or your Google Account.
 - To ask us to delete analytics data linked to your installation, write to {{ site.support_email }} and include your Player ID (Settings). We will forward the request to Google where possible.
 
-## 10. Your rights
+## 11. Your rights
 
-Depending on where you live (for example under the GDPR, UK GDPR or US state laws), you may have the right to access, correct, delete or port your data, to object to or restrict processing, to withdraw consent at any time (Settings &gt; Privacy options), and to complain to a data protection authority. Because we do not hold an account for you, most requests are handled through the controls above; for anything else contact {{ site.support_email }}.
+Depending on where you live (for example under the GDPR, UK GDPR or US state laws), you may have the right to access, correct, delete or port your data, to object to or restrict processing, and to withdraw consent at any time (Settings &gt; Privacy options). Because we do not hold an account for you, most requests are handled through the controls above; for anything else contact {{ site.support_email }}. We answer within one month.
 
-## 11. Children
+You also have the right to lodge a complaint with a data protection supervisory authority. Our lead authority is the Estonian Data Protection Inspectorate (Andmekaitse Inspektsioon, <https://www.aki.ee>); you may also contact the authority in your own country.
+
+## 12. Children
 
 The App is intended for people aged 13 and older and is not directed at children. We do not knowingly collect personal data from children under 13. If you believe a child has used the App and data was collected, contact us and we will help remove it.
 
-## 12. Permissions the App uses
+## 13. Permissions the App uses
 
 Internet and network state (ads, analytics, purchases, Play Games), notifications (reminders, only after you allow them on Android 13 and later), run at startup (to keep scheduled reminders after a restart), advertising ID (ads) and Google Play billing (purchases).
 
-## 13. Changes
+## 14. Changes
 
 If we change this policy, we will update this page and the effective date. When the change is significant, the App will ask you to review the updated terms.
 
-## 14. Contact
+## 15. Contact
 
-{{ site.developer }}, e-mail: **{{ site.support_email }}**
+{{ site.legal_name }} ({{ site.legal_country }}), e-mail: **[{{ site.support_email }}](mailto:{{ site.support_email }})**

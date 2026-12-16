@@ -36,4 +36,4 @@ Game data is stored on your device; clearing the App's storage or uninstalling d
 - [Privacy Policy]({{ '/privacy.html' | relative_url }})
 - [Terms of Use]({{ '/terms.html' | relative_url }})
 
-Developer: {{ site.developer }}
+Developer: {{ site.developer }}, published by {{ site.legal_name }} ({{ site.legal_country }}). Contact: [{{ site.support_email }}](mailto:{{ site.support_email }})
