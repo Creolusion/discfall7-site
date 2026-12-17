@@ -29,7 +29,7 @@ Use the **Notifications** switch in the App's Settings, or Android Settings &gt;
 Make sure you are signed in to Google Play Games and online. Progress made offline is sent the next time you are signed in.
 
 **How do I delete my data?**
-Game data is stored on your device; clearing the App's storage or uninstalling deletes it. Play Games data (achievements, scores, cloud save) can be deleted in the Play Games app or your Google Account. For analytics data, e-mail us with your Player ID. See the [Privacy Policy]({{ '/privacy.html' | relative_url }}).
+Game data is stored on your device; clearing the App's storage or uninstalling deletes it. Play Games data (achievements, scores, cloud save) can be deleted in the Play Games app or your Google Account. Analytics data is pseudonymous (tied to a random app-instance identifier, not to your Player ID): withdraw consent in Settings > Privacy options (where shown) or clear the App's data / reinstall to reset the identifier; questions to {{ site.support_email }}. See the [Privacy Policy]({{ '/privacy.html' | relative_url }}).
 
 ## Legal
 

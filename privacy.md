@@ -18,7 +18,7 @@ We do not run our own servers for the App. We do not ask for your name, e-mail a
 ## 1. Data stored only on your device
 
 - **Game progress and settings:** saved games, scores and statistics, achievements, sound and display settings, the tutorial state and whether you bought "Remove Ads". This data is stored locally. It is removed when you clear the App's data or uninstall the App (Android device backup may keep a copy if you turned backup on).
-- **Player ID:** a random identifier created by the App on first launch and shown in Settings. It is stored on your device and is not linked to your identity. If you contact support, you may choose to share it with us so we can look into a problem.
+- **Player ID:** a random identifier created by the App on first launch and shown in Settings. It is stored on your device, is not linked to your identity and is not sent to us, to Google or to any analytics service by the App. It is used for two things only: you may choose to quote it when you contact support, so we can look into a problem; and, in cases of abuse or fraud (for example purchase chargebacks), we can add it to a block list that the App downloads through Firebase Remote Config and compares on your device (see section 3).
 - **Reminders:** reminder notifications are scheduled on your device. Scheduling them sends no data anywhere. You can turn them off in the App's Settings or in Android settings.
 
 ## 2. Advertising (Google AdMob)
@@ -33,15 +33,16 @@ Google's use of this data is described in its policies: <https://policies.google
 
 ## 3. Analytics, crash reports and remote configuration (Google Firebase)
 
-- **Firebase Analytics** records how the App is used: for example app start, game start and end with mode, score, level and longest chain, level ups, ads shown, purchase results (success, cancelled, failed), answers to the rating and notification prompts, and taps on reminders. It also processes an app-instance identifier, device model, OS version, app version, language and approximate country (derived from the IP address). We use it to understand which features are used and to balance the game. Analytics storage follows your consent choice where consent is required (Google Consent Mode).
+- **Firebase Analytics** records how the App is used: for example app and session start, game start and end with mode, score, level and longest chain, level ups, board clears, ads shown, purchase results (success, cancelled, failed, restored), answers to the rating and notification prompts, and taps on reminders. It also processes an app-instance identifier, device model, OS version, app version, language and approximate country (derived from the IP address). We use it to understand which features are used and to balance the game. Analytics storage follows your consent choice where consent is required (Google Consent Mode).
+- **Analytics data is pseudonymous:** it is tied to the Firebase app-instance identifier, which is random and specific to this installation. The App does not send your Player ID, your Play Games ID, your name or your e-mail address to Analytics, so we cannot look up or single out your analytics data from any of them. To limit or end analytics collection: withdraw or change consent in **Settings &gt; Privacy options** (where shown); to reset the identifier, clear the App's data or reinstall the App (a new app-instance identifier is created and the old data is no longer linked to your device).
 - **Firebase Crashlytics** collects crash reports when the App crashes: stack traces, device model, OS version, app version, free memory and disk space, and a Crashlytics installation identifier. We use it only to find and fix bugs. Crash reports are kept for 90 days.
-- **Firebase Remote Config** lets us change game settings (for example ad frequency or a required minimum version) without an update. To fetch the settings, the App sends a Firebase installation identifier and app information to Google.
+- **Firebase Remote Config** lets us change game settings (for example ad frequency or a required minimum version) without an update. To fetch the settings, the App sends a Firebase installation identifier and app information to Google. The settings can include the block list of Player IDs described in section 1; the App downloads the whole list and checks it on your device, so your Player ID is not sent.
 
 Firebase data is processed by Google as our service provider: <https://firebase.google.com/support/privacy>.
 
 ## 4. Google Play Games Services
 
-If you are signed in to **Google Play Games**, the App uses it for achievements, leaderboards and a cloud copy of your progress (Saved Games). The App receives your Play Games player ID and display name, and sends your scores, unlocked achievements and a progress summary (statistics per mode) to Google so they appear in your Play Games profile and on public leaderboards. Your leaderboard entries are visible to other players according to your Play Games profile settings. You can manage or delete this data in the Play Games app or in your Google Account. See <https://policies.google.com/privacy>.
+If you are signed in to **Google Play Games**, the App uses it for achievements, leaderboards and a cloud copy of your progress (Saved Games). The App receives your Play Games player ID and display name (and the display names and scores of the players shown on the leaderboards it opens), and sends your scores, unlocked achievements and a progress summary (statistics per mode, unlocked achievements and the highest level reached) to Google so they appear in your Play Games profile and on public leaderboards and can be restored on another device. The progress summary does not contain your Player ID or settings. Your leaderboard entries are visible to other players according to your Play Games profile settings. You can manage or delete this data in the Play Games app or in your Google Account. See <https://policies.google.com/privacy>.
 
 ## 5. Purchases (Google Play Billing)
 
@@ -72,11 +73,11 @@ Data sent by the App to Google services is encrypted in transit (HTTPS/TLS). Goo
 ## 10. Retention and deletion
 
 - Local data: until you clear the App's data or uninstall it.
-- Analytics: kept according to the Google Analytics retention setting for event data, then deleted.
+- Analytics: event data is kept for the period set in Google Analytics, at most 14 months, then deleted automatically.
 - Crash reports: 90 days.
 - Support e-mails: as long as needed to handle your request.
 - Play Games data: until you delete it in Play Games or your Google Account.
-- To ask us to delete analytics data linked to your installation, write to {{ site.support_email }} and include your Player ID (Settings). We will forward the request to Google where possible.
+- Analytics deletion: because analytics data is tied only to a random app-instance identifier, we cannot find it from your Player ID or e-mail. You can stop or limit collection by withdrawing consent in **Settings &gt; Privacy options** (where shown) and reset the identifier by clearing the App's data or reinstalling it; older data is then no longer linked to your device and is deleted at the end of the retention period. Questions: {{ site.support_email }}.
 
 ## 11. Your rights
 
@@ -90,7 +91,7 @@ The App is intended for people aged 13 and older and is not directed at children
 
 ## 13. Permissions the App uses
 
-Internet and network state (ads, analytics, purchases, Play Games), notifications (reminders, only after you allow them on Android 13 and later), run at startup (to keep scheduled reminders after a restart), advertising ID (ads) and Google Play billing (purchases).
+Internet and network state (ads, analytics, purchases, Play Games), notifications (reminders, only after you allow them on Android 13 and later), run at startup (to keep scheduled reminders after a restart), vibration (reminders), short background work (wake lock, used by the Google SDKs), advertising ID and Android ad-services APIs (ads and ad measurement), Google Play install referrer (ad and analytics attribution) and Google Play billing (purchases). The App does not request location, camera, microphone, contacts, storage, phone or account access.
 
 ## 14. Changes
 
